@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajaia - Enterprise AI Consulting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top, #0a192f 0%, #020617 100%);
+            color: white;
+            overflow-x: hidden;
+            margin: 0;
+        }
+
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            /* Filter to make it look more like water waves */
+            filter: blur(0.5px);
+        }
+
+        .main-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+
+        .nav-link {
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #38bdf8;
+        }
+
+        .hero-title {
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .connect-btn {
+            background-color: #3b82f6;
+            transition: all 0.3s ease;
+        }
+
+        .connect-btn:hover {
+            background-color: #2563eb;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+        }
+
+        .glass-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .glass-box:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(56, 189, 248, 0.4);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="main-wrapper">
+        <nav class="border-b border-white/10">
+            <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
+                <div class="flex items-center space-x-12">
+                    <div class="text-3xl font-bold tracking-tighter uppercase">AJAIA</div>
+                    <div class="hidden md:flex space-x-8 text-sm">
+                        <a href="#" class="nav-link text-sky-400">Home</a>
+                        <a href="#" class="nav-link text-white/80">Services</a>
+                        <a href="#" class="nav-link text-white/80">Who We Serve</a>
+                        <a href="#" class="nav-link text-white/80">Insights</a>
+                        <a href="#" class="nav-link text-white/80">About</a>
+                        <a href="#" class="nav-link text-white/80">Products</a>
+                    </div>
+                </div>
+                <button class="connect-btn text-white px-8 py-3 rounded-md font-semibold flex items-center group">
+                    Let's Connect 
+                    <span class="ml-2 transition-transform group-hover:translate-x-1">→</span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="max-w-6xl mx-auto px-6 pt-32 text-center">
+            <h1 class="hero-title text-6xl md:text-8xl font-bold mb-8">
+                Turning <span class="text-white/40">AI curiosity</span><br>
+                into <span class="text-white">AI capability</span>
+            </h1>
+            
+            <p class="max-w-3xl mx-auto text-gray-400 text-lg md:text-xl mb-20 leading-relaxed font-light">
+                Ajaia is an enterprise AI consulting and implementation firm helping organizations define AI strategy, train their workforce, optimize critical workflows, and deploy secure, scalable AI systems.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-20">
+                <div class="glass-box p-8 rounded-sm text-left flex items-center space-x-4">
+                    <div class="opacity-60">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                    </div>
+                    <span class="text-xl font-medium">Strategy</span>
+                </div>
+
+                <div class="glass-box p-8 rounded-sm text-left flex items-center space-x-4">
+                    <div class="opacity-60">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2m8-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path></svg>
+                    </div>
+                    <span class="text-xl font-medium leading-tight">Workforce Enablement</span>
+                </div>
+
+                <div class="glass-box p-8 rounded-sm text-left flex items-center space-x-4">
+                    <div class="opacity-60">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                    </div>
+                    <span class="text-xl font-medium leading-tight">Process Optimization</span>
+                </div>
+
+                <div class="glass-box p-8 rounded-sm text-left flex items-center space-x-4">
+                    <div class="opacity-60">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"></path></svg>
+                    </div>
+                    <span class="text-xl font-medium leading-tight">Custom AI Development</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Specific wave-like mesh configuration
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 160, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#0ea5e9" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.5, "random": false },
+                "size": { "value": 1.5, "random": true },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 120,
+                    "color": "#0ea5e9",
+                    "opacity": 0.2,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 0.8,
+                    "direction": "bottom", // Waves tend to have a downward flow
+                    "random": true,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false,
+                    "attract": { "enable": true, "rotateX": 600, "rotateY": 1200 }
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": true, "mode": "bubble" },
+                    "onclick": { "enable": true, "mode": "repulse" },
+                    "resize": true
+                },
+                "modes": {
+                    "bubble": { "distance": 250, "size": 3, "duration": 2, "opacity": 0.8, "speed": 3 },
+                    "repulse": { "distance": 400, "duration": 0.4 }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+
+
+
+
+
+
+    
+
+<section class="py-20 bg-white font-sans">
+    <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 mb-24 shadow-2xl">
+            <div class="bg-[#031544] text-white p-12 border-r border-white/10">
+                <div class="text-7xl font-bold mb-2 tracking-tighter">12<span class="text-3xl font-light ml-1">M+</span></div>
+                <div class="text-sm uppercase tracking-widest font-semibold text-gray-300">Lives Impacted</div>
+            </div>
+            <div class="bg-[#031544] text-white p-12 border-r border-white/10">
+                <div class="text-7xl font-bold mb-2 tracking-tighter">$100<span class="text-3xl font-light ml-1">M+</span></div>
+                <div class="text-sm uppercase tracking-widest font-semibold text-gray-300">Annual Savings Generated</div>
+            </div>
+            <div class="bg-[#031544] text-white p-12">
+                <div class="text-7xl font-bold mb-2 tracking-tighter">1,300<span class="text-3xl font-light ml-1">+</span></div>
+                <div class="text-sm uppercase tracking-widest font-semibold text-gray-300">AI Employees Built</div>
+            </div>
+        </div>
+
+        <div class="text-center mb-20">
+            <h2 class="text-5xl md:text-6xl font-extrabold text-[#031544] mb-6 tracking-tight">
+                <span class="text-[#2563eb] italic mr-3">AJAIA</span>AI Transformation Model
+            </h2>
+            <p class="text-gray-500 text-xl max-w-2xl mx-auto font-medium">
+                We install the strategic, technical, and operational pillars required to help you win the AI moment.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            
+            <div class="space-y-12">
+                <div class="flex items-start">
+                    <div class="mr-8 flex flex-col items-center">
+                        <div class="w-10 h-1 bg-[#031544] mb-1 rounded-full"></div>
+                        <i class="fas fa-caret-up text-[#031544] text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#031544] mb-2">AI Strategy</h3>
+                        <p class="text-[#2563eb] font-semibold text-lg">The fundamental foundation.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start">
+                    <div class="mr-8 text-[#031544] text-4xl">
+                        <i class="fas fa-columns"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#031544] mb-2">AI Workforce Enablement</h3>
+                        <p class="text-[#2563eb] font-semibold text-lg">Ensures your people are ready.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start">
+                    <div class="mr-8 text-[#5b78c7] text-4xl">
+                        <i class="fas fa-columns"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#031544] mb-2">AI Process Optimization</h3>
+                        <p class="text-[#2563eb] font-semibold text-lg">Ensures your workflows scale.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start">
+                    <div class="mr-8 text-[#9eb4f0] text-4xl">
+                        <i class="fas fa-columns"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#031544] mb-2">Custom AI Development</h3>
+                        <p class="text-[#2563eb] font-semibold text-lg">Bridges any remaining gaps.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center lg:justify-end">
+                <div class="w-full max-w-xl">
+                    <img src="images/1.png" 
+                         alt="AI Transformation Pillars" 
+                         class="w-full h-auto rounded-lg shadow-sm">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="py-24 bg-white font-sans border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        
+        <h2 class="text-4xl md:text-5xl font-extrabold text-[#031544] mb-16 tracking-tight leading-tight">
+            Enterprise AI Strategy & Integration <br class="hidden md:block"> Across the World’s Leading Platforms
+        </h2>
+
+        <div class="mb-20">
+            <p class="text-xs font-bold text-gray-400 uppercase tracking-[0.3em] mb-10">
+                The World's Leading Foundation Models Strategically Deployed and Governed
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 items-center justify-items-center opacity-70 hover:opacity-100 transition-all duration-500">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg" alt="Anthropic" class="h-6 md:h-8 object-contain">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" alt="Gemini" class="h-7 md:h-9 object-contain">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg" alt="Meta" class="h-6 md:h-8 object-contain">
+               <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Anthropic_logo.svg" alt="Anthropic" class="h-7 md:h-9 object-contain">
+            </div>
+        </div>
+
+        <div class="mb-24">
+            <p class="text-xs font-bold text-gray-400 uppercase tracking-[0.3em] mb-10">
+                AI Expertise Across the Systems That Power Your Operations
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 items-center justify-items-center opacity-70 hover:opacity-100 transition-all duration-500">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" class="h-6 md:h-8 object-contain">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="Salesforce" class="h-10 md:h-12 object-contain">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/HubSpot_Logo.svg" alt="HubSpot" class="h-6 md:h-8 object-contain">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" class="h-6 md:h-8 object-contain">
+            </div>
+        </div>
+
+        <div class="flex items-center justify-start space-x-4 mb-8">
+            <div class="bg-[#031544] p-1 px-2 text-[10px] text-white font-bold uppercase tracking-tighter">
+                ■ Our Services
+            </div>
+            <div class="h-[1px] bg-gray-200 flex-grow"></div>
+        </div>
+
+        <div class="text-left">
+            <h3 class="text-4xl md:text-5xl font-extrabold text-[#031544]">
+                Ajaia enables <span class="bg-[#031544] text-white px-2">AI adoption on your terms</span>
+            </h3>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="py-20 bg-white font-sans">
+    <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="mb-16 text-left">
+            <h2 class="text-4xl md:text-5xl font-bold text-[#031544]">
+                Ajaia enables <span class="bg-[#031544] text-white px-3 py-1">AI adoption on your terms</span>
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-10">
+            
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/strategic-consulting-concept-illustration_114360-8994.jpg" alt="Strategy" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">AI Strategy & Advisory</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> AI opportunity mapping</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Workflow + data readiness assessments</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> AI investment roadmap (ROI)</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Automation & workforce strategy</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> Fractional AI Officer (fAIO)</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/robotic-process-automation-concept-illustration_114360-15104.jpg" alt="Engineering" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">AI Engineering & Automation</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> AI agents & automated workflows</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Cross-system AI layer integration</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> Robotic process automation</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Multi-department workflow automation</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> AI-powered reporting dashboards</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/mentoring-concept-illustration_114360-7531.jpg" alt="Training" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">AI Training & Enablement</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> AI Leadership Training</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Departmental AI Workshops</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> AI Coaching & Mentoring</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Prompt Engineering Programs</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> On-Demand AI Upskilling Pathways</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/app-development-concept-illustration_114360-5110.jpg" alt="Custom Dev" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">Custom AI Development</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> Custom AI Applications & Internal Tools</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Multi-Model AI Orchestration</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> Intelligent Document Processing</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Secure Cloud and VPC Deployments</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> Model Embeddings and RAG</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/ai-technology-concept-illustration_114360-7033.jpg" alt="AI Agents" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">AI Agents & Workflow Automation</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> AI Agents for Operations & Finance</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Multi-step Workflow Automation</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> Cross-system integrations (CRM/ERP)</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Hybrid AI plus RPA tasks</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> Human-in-the-loop review systems</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+            <div class="bg-[#ebf2ff] rounded-sm p-10 flex flex-col lg:flex-row items-stretch border border-blue-100 min-h-[450px]">
+                <div class="w-full lg:w-1/2 flex items-center justify-center p-4">
+                    <img src="https://img.freepik.com/free-vector/full-stack-developer-concept-illustration_114360-1581.jpg" alt="Full Stack" class="max-w-full h-72 object-contain mix-blend-multiply">
+                </div>
+                <div class="w-full lg:w-1/2 flex flex-col justify-center px-4">
+                    <h3 class="text-2xl font-bold text-[#031544] mb-6 border-b border-blue-200 pb-4">Full-Stack AI Implementation</h3>
+                    <ul class="space-y-4 text-sm font-medium text-gray-700">
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">01</span> End-to-End Strategy & Architecture</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">02</span> Custom AI Application Ecosystems</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">03</span> Full integration across internal tools</li>
+                        <li class="flex gap-4 border-b border-blue-100 pb-2"><span class="text-blue-600">04</span> Secure On-Prem & Hybrid Deployments</li>
+                        <li class="flex gap-4"><span class="text-blue-600">05</span> Workforce Training & Adoption</li>
+                    </ul>
+                    <a href="#" class="inline-block mt-8 text-blue-600 font-bold text-xs hover:underline uppercase tracking-widest">View Service →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="py-24 bg-white font-sans text-[#031544]">
+    <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">
+                Helping organizations launch, <br> scale, and thrive with AI.
+            </h2>
+        </div>
+
+        <div class="mb-16">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-[#031544] w-3 h-3"></div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">Industries</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100 transition-colors duration-300">
+                    <div class="bg-[#031544] p-5 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </div>
+                    <span class="px-6 font-semibold text-lg">Healthcare</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100 transition-colors duration-300">
+                    <div class="bg-[#031544] p-5 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+                    </div>
+                    <span class="px-6 font-semibold text-lg">Financial Services</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100 transition-colors duration-300">
+                    <div class="bg-[#031544] p-5 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+                    </div>
+                    <span class="px-6 font-semibold text-lg">Education</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100 transition-colors duration-300">
+                    <div class="bg-[#031544] p-5 flex items-center justify-center text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+                    </div>
+                    <span class="px-6 font-semibold text-lg">Government & Public Sector</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-16">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-[#031544] w-3 h-3"></div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">Partners</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Private Equity</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8l-8 8"/><path d="M8 8l8 8"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Venture Capital</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Technology Partners</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Service Providers</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="M3 9h18"/><path d="M3 15h18"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Governance Boards</span>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-[#031544] w-3 h-3"></div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">Organization Sizes</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100 transition-all">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Startup</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="16" x="2" y="6" rx="2"/><rect width="8" height="20" x="14" y="2" rx="2"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Small Business</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Mid-Market</span>
+                </div>
+                <div class="flex items-center bg-[#ebf2ff] hover:bg-blue-100">
+                    <div class="bg-[#031544] p-5 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/></svg></div>
+                    <span class="px-6 font-semibold text-lg">Enterprise</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="py-24 bg-white font-sans">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row gap-16">
+        
+        <div class="lg:w-1/3">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-[#031544] w-3 h-3"></div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">Frequently Asked Questions</span>
+            </div>
+            <h2 class="text-5xl font-bold text-[#031544] leading-tight">
+                We get asked <br> this all the time
+            </h2>
+        </div>
+
+        <div class="lg:w-2/3 space-y-4">
+            
+            <div class="border border-blue-100 overflow-hidden">
+                <div class="bg-[#031544] p-6 relative">
+                    <div class="absolute top-0 right-0 bg-white text-[#031544] text-[10px] font-bold px-4 py-1 uppercase tracking-widest">Answer</div>
+                    <p class="text-white text-sm leading-relaxed mt-2">
+                        An enterprise AI implementation consultancy helps large companies move from AI strategy to production, including use-case selection, solution build, integration, governance, and adoption.
+                    </p>
+                </div>
+                <div class="bg-[#ebf2ff] p-5 flex justify-between items-center relative">
+                    <div class="absolute -top-3 left-6 bg-white border border-blue-200 text-[#031544] text-[9px] font-bold px-3 py-0.5 uppercase tracking-tighter">Question</div>
+                    <h3 class="text-[#031544] font-semibold">What does an enterprise AI implementation consultancy do?</h3>
+                    <button class="text-[#031544] text-xl font-light">×</button>
+                </div>
+            </div>
+
+            <div class="border border-blue-100 group">
+                <div class="bg-[#ebf2ff] p-5 flex justify-between items-center relative cursor-pointer">
+                    <div class="absolute -top-3 left-6 bg-white border border-blue-200 text-[#031544] text-[9px] font-bold px-3 py-0.5 uppercase tracking-tighter">Question</div>
+                    <h3 class="text-[#031544] font-semibold">Why do Fortune 1000 companies choose a premium AI implementation partner?</h3>
+                    <button class="text-blue-600 text-2xl font-light">+</button>
+                </div>
+            </div>
+
+            <div class="border border-blue-100 group">
+                <div class="bg-[#ebf2ff] p-5 flex justify-between items-center relative cursor-pointer">
+                    <div class="absolute -top-3 left-6 bg-white border border-blue-200 text-[#031544] text-[9px] font-bold px-3 py-0.5 uppercase tracking-tighter">Question</div>
+                    <h3 class="text-[#031544] font-semibold">How is Ajaia different from a traditional AI strategy consulting firm?</h3>
+                    <button class="text-blue-600 text-2xl font-light">+</button>
+                </div>
+            </div>
+
+            <div class="border border-blue-100 group">
+                <div class="bg-[#ebf2ff] p-5 flex justify-between items-center relative cursor-pointer">
+                    <div class="absolute -top-3 left-6 bg-white border border-blue-200 text-[#031544] text-[9px] font-bold px-3 py-0.5 uppercase tracking-tighter">Question</div>
+                    <h3 class="text-[#031544] font-semibold">What industries does Ajaia support for enterprise AI transformation?</h3>
+                    <button class="text-blue-600 text-2xl font-light">+</button>
+                </div>
+            </div>
+
+            <div class="border border-blue-100 group">
+                <div class="bg-[#ebf2ff] p-5 flex justify-between items-center relative cursor-pointer">
+                    <div class="absolute -top-3 left-6 bg-white border border-blue-200 text-[#031544] text-[9px] font-bold px-3 py-0.5 uppercase tracking-tighter">Question</div>
+                    <h3 class="text-[#031544] font-semibold">Can Ajaia deliver custom AI development for enterprise workflows?</h3>
+                    <button class="text-blue-600 text-2xl font-light">+</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<footer class="bg-[#031544] text-white pt-20 pb-10 font-sans">
+    <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="bg-[#93c5fd] p-8 md:p-12 flex flex-col md:flex-row justify-between items-center mb-20 relative overflow-hidden">
+            <div class="absolute left-0 top-0 h-full opacity-20">
+                <svg width="200" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <circle cx="0" cy="50" r="40" fill="none" stroke="black" stroke-width="0.5" />
+                    <circle cx="0" cy="50" r="50" fill="none" stroke="black" stroke-width="0.5" />
+                    <circle cx="0" cy="50" r="60" fill="none" stroke="black" stroke-width="0.5" />
+                </svg>
+            </div>
+            
+            <div class="relative z-10">
+                <h3 class="text-[#031544] text-2xl md:text-3xl font-bold mb-4">AI moves quickly—and so should you.</h3>
+                <p class="text-[#031544]/80 text-lg">We'll help you turn uncertainty into an <br class="hidden md:block"> actionable plan built for measurable impact.</p>
+            </div>
+            
+            <button class="mt-8 md:mt-0 relative z-10 bg-[#031544] text-white px-8 py-4 flex items-center group font-bold">
+                Let's Connect 
+                <span class="ml-3 group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-16 border-b border-white/10">
+            <div>
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Email</span>
+                </div>
+                <a href="mailto:contact@ajaia.ai" class="text-xl hover:text-blue-300 transition">contact@ajaia.ai</a>
+            </div>
+            <div>
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Address</span>
+                </div>
+                <p class="text-gray-300 leading-relaxed">450 Park Avenue South<br>New York, NY 10016</p>
+            </div>
+            <div>
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Socials</span>
+                </div>
+                <a href="#" class="text-gray-300 hover:text-white transition">Linkedin</a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 py-16">
+            <div>
+                <div class="flex items-center space-x-2 mb-8">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Pages</span>
+                </div>
+                <ul class="space-y-4">
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition">Home <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Services <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Who We Serve <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Insights <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">About <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Products <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="flex items-center space-x-2 mb-8">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Services</span>
+                </div>
+                <ul class="space-y-4">
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition">AI Strategy & Advisory <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">AI Engineering & Automation <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">AI Training & Enablement <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Custom AI Development <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">AI Agents & Workflow Automation <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Full-Stack AI Implementation <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="flex items-center space-x-2 mb-8">
+                    <div class="bg-white w-2 h-2"></div>
+                    <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">Products</span>
+                </div>
+                <ul class="space-y-4">
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition text-sm">AI Scout Tool | Due Diligence Platform for M&A <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">Multi Model AI Platform <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">AI Government Proposal Writer <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4">AI-Powered Clinical Training Platform <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                    <li><a href="#" class="flex justify-between items-center group text-gray-300 hover:text-white transition border-t border-white/5 pt-4 text-sm">AI Translator for Healthcare <span class="opacity-0 group-hover:opacity-100 transition">→</span></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-end pt-10 border-t border-white/10">
+            <div class="space-y-4 order-2 md:order-1 mt-8 md:mt-0">
+                <a href="#" class="block text-gray-500 hover:text-white text-sm transition">Privacy Policy</a>
+                <a href="#" class="block text-gray-500 hover:text-white text-sm transition">Terms and Conditions</a>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-8xl md:text-[120px] font-black tracking-tighter leading-none opacity-100">AJAIA</h2>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
